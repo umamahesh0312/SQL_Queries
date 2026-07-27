@@ -1,0 +1,8 @@
+# Database files generated when running/testing locally
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
